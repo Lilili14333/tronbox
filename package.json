@@ -19,9 +19,9 @@
   },
   "dependencies": {
     "@solidity-parser/parser": "0.20.2",
-    "ajv": "6.12.6",
+    "ajv": "6.14.0",
     "async": "2.6.4",
-    "axios": "1.12.0",
+    "axios": "1.13.5",
     "bignumber.js": "7.2.1",
     "chai": "4.1.2",
     "chalk": "2.4.2",
@@ -41,12 +41,12 @@
     "original-require": "1.0.1",
     "solc": "0.8.25",
     "source-map-support": "0.5.21",
-    "tmp": "0.0.33",
+    "tmp": "0.2.4",
     "tronweb": "6.1.1",
     "tsort": "0.0.1",
     "vcsurl": "0.1.1",
     "yargs": "15.4.1",
-    "yauzl": "3.2.0"
+    "yauzl": "3.2.1"
   },
   "devDependencies": {
     "@babel/cli": "7.28.3",
